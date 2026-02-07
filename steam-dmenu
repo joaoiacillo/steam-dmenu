@@ -28,7 +28,7 @@ MAP="$(map_apps)"
 choose_app() {
     echo "$ARGS" > /dev/stderr
     echo "$MAP"                                     |
-        cut -d: -f2                                 |
+        cut -d: --complement -f1                    |
         dmenu -p "[run:steamapp]" "$@"
 }
 
